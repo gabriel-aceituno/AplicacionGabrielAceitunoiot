@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="pastel_blue_light">#D6EAF8</color>
+    <color name="pastel_blue_medium">#AED6F1</color>
+    <color name="pastel_blue_dark">#85C1E9</color>
+    <color name="pastel_green_light">#D4EFDF</color>
+    <color name="pastel_green_medium">#A9DFBF</color>
+    <color name="pastel_green_dark">#7DCEA0</color>
+
+    <color name="colorPrimary">@color/pastel_blue_dark</color>
+    <color name="colorPrimaryVariant">@color/pastel_blue_medium</color>
+    <color name="colorOnPrimary">@color/white</color>
+    <color name="colorSecondary">@color/pastel_green_dark</color>
+    <color name="colorSecondaryVariant">@color/pastel_green_medium</color>
+    <color name="colorOnSecondary">@color/white</color>
+    <color name="colorError">#FFCCBC</color>
+    <color name="colorOnError">@color/black</color>
+    <color name="colorSurface">@color/pastel_blue_light</color>
+    <color name="colorOnSurface">@color/black</color>
+    <color name="android_background_color">@color/pastel_blue_light</color>
+</resources>
